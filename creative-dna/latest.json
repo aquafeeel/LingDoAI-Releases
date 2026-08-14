@@ -1,0 +1,670 @@
+{
+  "schemaVersion": "lingdo-creative-dna-update/v1",
+  "version": "1.1.1",
+  "publishedAt": "2026-08-14T14:49:01.461Z",
+  "itemCount": 60,
+  "caseCount": 49,
+  "skillCount": 11,
+  "files": [
+    {
+      "path": "catalog.json",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/catalog.json",
+      "size": 554578,
+      "sha256": "b5628b7573cf1120312634ee3199b4f4fd6019d8f2af083f19ec85591ab4bd09"
+    },
+    {
+      "path": "posters/reddit-1vgynd7-chibi-pinch.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/reddit-1vgynd7-chibi-pinch.webp",
+      "size": 56884,
+      "sha256": "ed4423ac8ed50af4d6394fb1186573c44b2edf6e917cf6e52c6b7b4c43121529"
+    },
+    {
+      "path": "posters/reddit-1vh8jy6-h3-high-card.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/reddit-1vh8jy6-h3-high-card.webp",
+      "size": 36496,
+      "sha256": "869a26ec24c54012c6bdf411b3ab767a8d3a5e5289fb4f8fe3f74e1d4b40ced2"
+    },
+    {
+      "path": "posters/reddit-1vhloyz-walter-prompt-guide.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/reddit-1vhloyz-walter-prompt-guide.webp",
+      "size": 37300,
+      "sha256": "9e1afb2e46d2656699244177da71baa99388a04dae423e1e2692a86b5731b85f"
+    },
+    {
+      "path": "posters/x-abulu8-2085626141759709286-browser-2085626141759709286-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-abulu8-2085626141759709286-browser-2085626141759709286-video-1.webp",
+      "size": 24530,
+      "sha256": "246aef372ec333ca0720ccf2c15365137dbc3e260122d19359e6f5f43b4bc2a6"
+    },
+    {
+      "path": "posters/x-adithatipalli-2086477914699170293-browser-2086477914699170293-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-adithatipalli-2086477914699170293-browser-2086477914699170293-video-1.webp",
+      "size": 24692,
+      "sha256": "5774156cfa69d7b603ecd04b91b816f90701ceaa143c5b78da3fb53af0c2bd86"
+    },
+    {
+      "path": "posters/x-aimikoda-2053053922332262547-browser-2053053922332262547-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-aimikoda-2053053922332262547-browser-2053053922332262547-video-1.webp",
+      "size": 42902,
+      "sha256": "6f162429184abf066e2e9ee37a8c48b177d0da99f2c5952702140156b00c616b"
+    },
+    {
+      "path": "posters/x-aimikoda-2083949566009778473-browser-2083949566009778473-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-aimikoda-2083949566009778473-browser-2083949566009778473-video-1.webp",
+      "size": 27896,
+      "sha256": "fb90f71e8a8ed3265f4a4564482db4598d97251f46c0987dd5a7e29dca214004"
+    },
+    {
+      "path": "posters/x-aimikoda-2086412223061135392-browser-2086412223061135392-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-aimikoda-2086412223061135392-browser-2086412223061135392-video-1.webp",
+      "size": 39162,
+      "sha256": "8b91ee096be5276f09dc22d9a2ac5dc483867206af6e6d1618cd6fcd423d5b11"
+    },
+    {
+      "path": "posters/x-aimikoda-2086553240448241802-browser-2086553240448241802-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-aimikoda-2086553240448241802-browser-2086553240448241802-video-1.webp",
+      "size": 45606,
+      "sha256": "b54fe58a96268e68484fd88d880c2868155585df91ba5a3f40ebb45bcd61ceee"
+    },
+    {
+      "path": "posters/x-aimikoda-2086782084723405173-browser-2086782084723405173-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-aimikoda-2086782084723405173-browser-2086782084723405173-video-1.webp",
+      "size": 36212,
+      "sha256": "4b5ed57cff51e228efeafbceb004758a36d6931182a80e41dfe3719b81eeb842"
+    },
+    {
+      "path": "posters/x-airina-xyz-2086404681480233236-browser-2086404681480233236-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-airina-xyz-2086404681480233236-browser-2086404681480233236-video-1.webp",
+      "size": 11134,
+      "sha256": "b6eb03a8d55f49b8d8738bea4ed0a8a649b0dbf3ee749d67f01f565c4dd440a3"
+    },
+    {
+      "path": "posters/x-aripratama293-2058715926451896397-browser-2058715926451896397-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-aripratama293-2058715926451896397-browser-2058715926451896397-video-1.webp",
+      "size": 21878,
+      "sha256": "924abf5ca8fdba397bd4556135ca832b946fc4ca7335c52654038f782b6e0860"
+    },
+    {
+      "path": "posters/x-arzoo12sh-2086407184309792852-browser-2086407184309792852-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-arzoo12sh-2086407184309792852-browser-2086407184309792852-video-1.webp",
+      "size": 16770,
+      "sha256": "66e05a3ba8bc0ff1d8cbf48c7eb8da2019d0f683cd6a7bf050d39a3e1d625b5f"
+    },
+    {
+      "path": "posters/x-charaspowerai-2085622021812039920-browser-2085622021812039920-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-charaspowerai-2085622021812039920-browser-2085622021812039920-video-1.webp",
+      "size": 16500,
+      "sha256": "e8d1c2078dd7a3c10b3a4ddbbe62640390f4585fdcdc77c7e69efb68eab9784f"
+    },
+    {
+      "path": "posters/x-charaspowerai-2086105326978281608-browser-2086105326978281608-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-charaspowerai-2086105326978281608-browser-2086105326978281608-video-1.webp",
+      "size": 10034,
+      "sha256": "adecb6a3c3357e47a88a890ae97f651b6ccb8c1c70fa31f9fa608471ed946187"
+    },
+    {
+      "path": "posters/x-charaspowerai-2086754531698725200-browser-2086754531698725200-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-charaspowerai-2086754531698725200-browser-2086754531698725200-video-1.webp",
+      "size": 20930,
+      "sha256": "ebb9da828db3bf5c9b0e11b64887ebcb157763dd3e9453bc117ab1eddacd141c"
+    },
+    {
+      "path": "posters/x-craftian-keskin-2082658222247137433-browser-2082658222247137433-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-craftian-keskin-2082658222247137433-browser-2082658222247137433-video-1.webp",
+      "size": 14490,
+      "sha256": "7df4799fecb24d3d9aa9bb047cb6a888cc5602cba38223ae258a6a3f2a18b073"
+    },
+    {
+      "path": "posters/x-decat2025-2086134168992236013-browser-2086134168992236013-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-decat2025-2086134168992236013-browser-2086134168992236013-video-1.webp",
+      "size": 12746,
+      "sha256": "6c644cfea1d168dec45a1887635f1a3f3039b2109f69c83982cffb348ba992fc"
+    },
+    {
+      "path": "posters/x-decat2025-2086287667948396933-browser-2086287667948396933-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-decat2025-2086287667948396933-browser-2086287667948396933-video-1.webp",
+      "size": 5514,
+      "sha256": "ac2e8d6e157a6376b2cede929a7ffb78128af402caa63f8a6cc39e9ad432ac9a"
+    },
+    {
+      "path": "posters/x-decat2025-2086379637874078201-browser-2086379637874078201-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-decat2025-2086379637874078201-browser-2086379637874078201-video-1.webp",
+      "size": 13392,
+      "sha256": "b5f97f23f82908448f33bd0f588abb094799680306b4366e0c37564fa367fa37"
+    },
+    {
+      "path": "posters/x-decat2025-2086476172783759520-browser-2086476172783759520-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-decat2025-2086476172783759520-browser-2086476172783759520-video-1.webp",
+      "size": 4028,
+      "sha256": "6ac6081afe349fcf1ac12e2c2aeedec2f2e188837a6150c4fd9c80270816c309"
+    },
+    {
+      "path": "posters/x-derek-wall90176-2086464559439855938-browser-2086464559439855938-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-derek-wall90176-2086464559439855938-browser-2086464559439855938-video-1.webp",
+      "size": 15840,
+      "sha256": "ae95eea96fb4f51ef6a5384eb0dfa45dfa6c2b1a8acc9284295e9b215d69217a"
+    },
+    {
+      "path": "posters/x-dheepanratnam-2086312209919963371-browser-2086312209919963371-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-dheepanratnam-2086312209919963371-browser-2086312209919963371-video-1.webp",
+      "size": 65882,
+      "sha256": "5c014c97736dfc214686747c8aee870dfecff14630a6a5e6ce63aa346e61efae"
+    },
+    {
+      "path": "posters/x-dheepanratnam-2086493087707086919-browser-2086493087707086919-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-dheepanratnam-2086493087707086919-browser-2086493087707086919-video-1.webp",
+      "size": 15340,
+      "sha256": "dc58c059eaaade1ae870f964f0697142c05d78c82a6fb7deec52c48eff8950ac"
+    },
+    {
+      "path": "posters/x-futurevibesai-2086443552649941148-browser-2086443552649941148-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-futurevibesai-2086443552649941148-browser-2086443552649941148-video-1.webp",
+      "size": 11308,
+      "sha256": "7715ab76a402d96100db04f535a281bb4b6f4a3c6e34faf0bdd240c4c4f470fa"
+    },
+    {
+      "path": "posters/x-futurevibesai-2086777152666796255-browser-2086777152666796255-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-futurevibesai-2086777152666796255-browser-2086777152666796255-video-1.webp",
+      "size": 22624,
+      "sha256": "476991e5c538c5c120f7157570d4ed8093e336bc1ec7812dee678f8b1970aee2"
+    },
+    {
+      "path": "posters/x-gizakdag-2086774589426643034-browser-2086774589426643034-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-gizakdag-2086774589426643034-browser-2086774589426643034-video-1.webp",
+      "size": 34656,
+      "sha256": "1a004ee35a0827f9f01f63a6548b67c51d5a4677c88b96fce055efafdede51b0"
+    },
+    {
+      "path": "posters/x-godofprompt-2086142925063516348-browser-2086142925063516348-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-godofprompt-2086142925063516348-browser-2086142925063516348-video-1.webp",
+      "size": 33004,
+      "sha256": "3991e445bbe2db81aea24b7570fbf7a641996c07cb464830923a6b182e009e02"
+    },
+    {
+      "path": "posters/x-i-amshiti-2086828210457604364-browser-2086828210457604364-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-i-amshiti-2086828210457604364-browser-2086828210457604364-video-1.webp",
+      "size": 24494,
+      "sha256": "6802ee34cfe4123d9d57c8928e1c78b1b6fb48f90ce12ff3f49f6e27ea19db53"
+    },
+    {
+      "path": "posters/x-iamahmedfaraz66-2086298926617903365-browser-2086298926617903365-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-iamahmedfaraz66-2086298926617903365-browser-2086298926617903365-video-1.webp",
+      "size": 13048,
+      "sha256": "c443e9bb2e8960f66abdd4969c23520b918e59435a1120649029ffa417f2cc19"
+    },
+    {
+      "path": "posters/x-imastudio-ai-2086429537127297091-browser-2086429537127297091-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-imastudio-ai-2086429537127297091-browser-2086429537127297091-video-1.webp",
+      "size": 48710,
+      "sha256": "2e66273e441c9a098798558048d4abc54e7ee7909115ef4b4cc49542f39aa975"
+    },
+    {
+      "path": "posters/x-john87445528-2086787356556685419-browser-2086787356556685419-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-john87445528-2086787356556685419-browser-2086787356556685419-video-1.webp",
+      "size": 40914,
+      "sha256": "02e63aeeebf75ca08c10111d93244f1ebc683f6322ecd747527c156be692b904"
+    },
+    {
+      "path": "posters/x-mayz1169-2086427292755247409-browser-2086427292755247409-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-mayz1169-2086427292755247409-browser-2086427292755247409-video-1.webp",
+      "size": 16188,
+      "sha256": "45aa28ea6372efb79407ef8aa8fdbf768f511e5c8a232a77aa16458a32f350f1"
+    },
+    {
+      "path": "posters/x-mayz1169-2086430481072218307-browser-2086430481072218307-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-mayz1169-2086430481072218307-browser-2086430481072218307-video-1.webp",
+      "size": 28066,
+      "sha256": "85945c476ab55fcc1af9d6536fae917a292962ec33ad00311a4fec70a5046c10"
+    },
+    {
+      "path": "posters/x-mimu-ai1-2086474098859987150-browser-2086474098859987150-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-mimu-ai1-2086474098859987150-browser-2086474098859987150-video-1.webp",
+      "size": 28034,
+      "sha256": "1314488f47fe10d86b5fc996bec3f42f50794de381403375c7bfe912bf7519d9"
+    },
+    {
+      "path": "posters/x-nicolasmariar-2086226500538273920-browser-2086226500538273920-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-nicolasmariar-2086226500538273920-browser-2086226500538273920-video-1.webp",
+      "size": 11380,
+      "sha256": "a0ee60203968e9c0a10bcc59001b04925993151b97f00bd8aa8279f26a8a01a3"
+    },
+    {
+      "path": "posters/x-nicolasmariar-2086951328098513269-browser-2086951328098513269-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-nicolasmariar-2086951328098513269-browser-2086951328098513269-video-1.webp",
+      "size": 42098,
+      "sha256": "3f3b70938bf79fb01a5f47ecfa207749ab75a87c44da74d7eee77d2b88589cd5"
+    },
+    {
+      "path": "posters/x-nvtdanh-2086774974921200055-browser-2086774974921200055-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-nvtdanh-2086774974921200055-browser-2086774974921200055-video-1.webp",
+      "size": 21696,
+      "sha256": "b8917108d6b2a2dd7c999cc8aa383353b671131ff17c038c934fb959e0fd8a90"
+    },
+    {
+      "path": "posters/x-oggii-0-2083436822085165289-browser-2083436822085165289-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-oggii-0-2083436822085165289-browser-2083436822085165289-video-1.webp",
+      "size": 17176,
+      "sha256": "255c20e477effeb15e1458725594e27fd6a1c0ee5a49b8f90e17912054ac6e7c"
+    },
+    {
+      "path": "posters/x-saniaspeaks-2085932310923251950-browser-2085932310923251950-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-saniaspeaks-2085932310923251950-browser-2085932310923251950-video-1.webp",
+      "size": 23618,
+      "sha256": "5c26486aac318615f64d6698e5e074fb8f3d6a261f3c36062b7f7c697112026a"
+    },
+    {
+      "path": "posters/x-sebatheepan-2084311486277599712-browser-2084311486277599712-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-sebatheepan-2084311486277599712-browser-2084311486277599712-video-1.webp",
+      "size": 11294,
+      "sha256": "499568601a8e84397c734e45a25b97088d11d8daed6a764d2adedf4beb279326"
+    },
+    {
+      "path": "posters/x-soranlan-2086461295818084617-browser-2086461295818084617-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-soranlan-2086461295818084617-browser-2086461295818084617-video-1.webp",
+      "size": 10112,
+      "sha256": "3c49255e2564d09cf979a796ba2a25bc65fd20ddf5c9835bfa80b0f03bcbb45c"
+    },
+    {
+      "path": "posters/x-strength04-x-2086471165581902327-browser-2086471165581902327-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-strength04-x-2086471165581902327-browser-2086471165581902327-video-1.webp",
+      "size": 88992,
+      "sha256": "7d7684aa81c96be6230be63f8f566cbc04a59799e9481ba95b52dff5c2e7e774"
+    },
+    {
+      "path": "posters/x-techhalla-2081333381401334006-browser-2081333381401334006-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-techhalla-2081333381401334006-browser-2081333381401334006-video-1.webp",
+      "size": 16178,
+      "sha256": "eae47c40c913fa42b02a1d303bbe82e2390728a2e8eba2b219a33d7a6e965779"
+    },
+    {
+      "path": "posters/x-techiebysa-2084600512180113820-browser-2084600512180113820-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-techiebysa-2084600512180113820-browser-2084600512180113820-video-1.webp",
+      "size": 30264,
+      "sha256": "5436cf39174accd226f042b876c05242b372b6406219304ed7c95a0db65568eb"
+    },
+    {
+      "path": "posters/x-techiebysa-2086089483682734427-browser-2086089483682734427-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-techiebysa-2086089483682734427-browser-2086089483682734427-video-1.webp",
+      "size": 53278,
+      "sha256": "08bd14fc1dd37f5ddf81bbf9aa8d8cabc5aa94756a1bb1194693b812b4a268a2"
+    },
+    {
+      "path": "posters/x-techiebysa-2086773163870871656-browser-2086773163870871656-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-techiebysa-2086773163870871656-browser-2086773163870871656-video-1.webp",
+      "size": 28974,
+      "sha256": "47559c03a39583372143e8aee3785a9026694aa8cf5889f1c6ff41756adb88ce"
+    },
+    {
+      "path": "posters/x-techiebysa-2086815556930281726-browser-2086815556930281726-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-techiebysa-2086815556930281726-browser-2086815556930281726-video-1.webp",
+      "size": 71508,
+      "sha256": "00231f2774e2318a131e2b84b47b765f47f4847d164a7c39bdb40f6a645a2bc7"
+    },
+    {
+      "path": "posters/x-zephyraleigh-2086466812347297938-browser-2086466812347297938-video-1.webp",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/posters/x-zephyraleigh-2086466812347297938-browser-2086466812347297938-video-1.webp",
+      "size": 40210,
+      "sha256": "6d3aa65f1968a14bba4631d4dfe203e35d21c06e87833ad8bbb50d2e830e7a87"
+    },
+    {
+      "path": "previews/reddit-1vgynd7-chibi-pinch.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/reddit-1vgynd7-chibi-pinch.gif",
+      "size": 4096512,
+      "sha256": "d78ab796fc507556a8b582d462c95a592640e80485696af7deb1b820a47452e4"
+    },
+    {
+      "path": "previews/reddit-1vh8jy6-h3-high-card.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/reddit-1vh8jy6-h3-high-card.gif",
+      "size": 3108045,
+      "sha256": "af76b39bc91978fc6ff42941b9e32260838fc0f48c4db7e5550acd7a27eac29b"
+    },
+    {
+      "path": "previews/reddit-1vhloyz-walter-prompt-guide.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/reddit-1vhloyz-walter-prompt-guide.gif",
+      "size": 5867358,
+      "sha256": "40f472d912b18a0ae5caf332a27a18e7c6d26739520be6c0dd4e83d866c17ad5"
+    },
+    {
+      "path": "previews/x-abulu8-2085626141759709286-browser-2085626141759709286-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-abulu8-2085626141759709286-browser-2085626141759709286-video-1.gif",
+      "size": 3967977,
+      "sha256": "e64f373563208a45046806450d060b932e238ccc1b5cddce336e90d04e4864ab"
+    },
+    {
+      "path": "previews/x-adithatipalli-2086477914699170293-browser-2086477914699170293-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-adithatipalli-2086477914699170293-browser-2086477914699170293-video-1.gif",
+      "size": 2338605,
+      "sha256": "c4f245cf9297b3ff15cbafe77d9e0e67f04e7f03e7c45f473893431f53b6ee9a"
+    },
+    {
+      "path": "previews/x-aimikoda-2053053922332262547-browser-2053053922332262547-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-aimikoda-2053053922332262547-browser-2053053922332262547-video-1.gif",
+      "size": 2590019,
+      "sha256": "cf993c466b526faf00ae507002af9d51ba1bee602a1a35df2b78b2d3d265a3cf"
+    },
+    {
+      "path": "previews/x-aimikoda-2083949566009778473-browser-2083949566009778473-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-aimikoda-2083949566009778473-browser-2083949566009778473-video-1.gif",
+      "size": 2104146,
+      "sha256": "329e5ef13f3e11ffdf2ed4839585bb154641520c94e93f23312adcd6ed03fbfe"
+    },
+    {
+      "path": "previews/x-aimikoda-2086412223061135392-browser-2086412223061135392-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-aimikoda-2086412223061135392-browser-2086412223061135392-video-1.gif",
+      "size": 3105840,
+      "sha256": "2f22e44fed2e9bb798298307fd3888e9d8a3a1b4cc99389c62dfbbb781b88da2"
+    },
+    {
+      "path": "previews/x-aimikoda-2086553240448241802-browser-2086553240448241802-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-aimikoda-2086553240448241802-browser-2086553240448241802-video-1.gif",
+      "size": 2423989,
+      "sha256": "e7c7c9d86e1a7b92d7d2c42088ebc1182c18b6a35b14c14393b28eac7efc1bba"
+    },
+    {
+      "path": "previews/x-aimikoda-2086782084723405173-browser-2086782084723405173-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-aimikoda-2086782084723405173-browser-2086782084723405173-video-1.gif",
+      "size": 2694040,
+      "sha256": "a19d3e96e0efbeb8390c1ae5265321d104112e9fdf4c86868106b6744050406a"
+    },
+    {
+      "path": "previews/x-airina-xyz-2086404681480233236-browser-2086404681480233236-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-airina-xyz-2086404681480233236-browser-2086404681480233236-video-1.gif",
+      "size": 2693097,
+      "sha256": "91d2dc5767b4201ad8ab2e01e503a4a56f05c14753a931236972b2895d3d205e"
+    },
+    {
+      "path": "previews/x-aripratama293-2058715926451896397-browser-2058715926451896397-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-aripratama293-2058715926451896397-browser-2058715926451896397-video-1.gif",
+      "size": 3446085,
+      "sha256": "d21c74b7827e3bbefb317b28ed09d1981b5acd35820c2ff7b69d9f2dbf37a742"
+    },
+    {
+      "path": "previews/x-arzoo12sh-2086407184309792852-browser-2086407184309792852-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-arzoo12sh-2086407184309792852-browser-2086407184309792852-video-1.gif",
+      "size": 3402083,
+      "sha256": "19cc555e88ce74ec7e994e35592c60d4a72406807e3e208414d2a319f1b15e6e"
+    },
+    {
+      "path": "previews/x-charaspowerai-2085622021812039920-browser-2085622021812039920-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-charaspowerai-2085622021812039920-browser-2085622021812039920-video-1.gif",
+      "size": 2954902,
+      "sha256": "bc3e433d5f54e390bf89bfaae674fe3cdac2dc0fa9d8cbb4743f3334bd3b87cf"
+    },
+    {
+      "path": "previews/x-charaspowerai-2086105326978281608-browser-2086105326978281608-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-charaspowerai-2086105326978281608-browser-2086105326978281608-video-1.gif",
+      "size": 3107710,
+      "sha256": "4477bb24e8904edf383a11351715d2abf96d024f4c48fb5596f45ae02d3e9fb1"
+    },
+    {
+      "path": "previews/x-charaspowerai-2086754531698725200-browser-2086754531698725200-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-charaspowerai-2086754531698725200-browser-2086754531698725200-video-1.gif",
+      "size": 5780152,
+      "sha256": "22927639307e8cf3394c857bc4ab9a5283fcf9a1b2a70960a704680fcc8ebf76"
+    },
+    {
+      "path": "previews/x-craftian-keskin-2082658222247137433-browser-2082658222247137433-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-craftian-keskin-2082658222247137433-browser-2082658222247137433-video-1.gif",
+      "size": 4077431,
+      "sha256": "5251f9c3f89ba9158caa3752985ce53044efbf1081dc598f53aee46ca98eb820"
+    },
+    {
+      "path": "previews/x-decat2025-2086134168992236013-browser-2086134168992236013-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-decat2025-2086134168992236013-browser-2086134168992236013-video-1.gif",
+      "size": 2829477,
+      "sha256": "532c2d73133d860c5e81f82f00720c4435404518748b105d1a7b1a73f3c1e907"
+    },
+    {
+      "path": "previews/x-decat2025-2086287667948396933-browser-2086287667948396933-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-decat2025-2086287667948396933-browser-2086287667948396933-video-1.gif",
+      "size": 3507803,
+      "sha256": "e3a66f77a75a0593dabd887e9a6310feee346bcf1a38ac8cff5e92a910b4e621"
+    },
+    {
+      "path": "previews/x-decat2025-2086379637874078201-browser-2086379637874078201-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-decat2025-2086379637874078201-browser-2086379637874078201-video-1.gif",
+      "size": 3537096,
+      "sha256": "b896b2cad757417da1ffd3fdb86a8ee9e2710ba52755788a8a1d5e5a72c927c4"
+    },
+    {
+      "path": "previews/x-decat2025-2086476172783759520-browser-2086476172783759520-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-decat2025-2086476172783759520-browser-2086476172783759520-video-1.gif",
+      "size": 3895571,
+      "sha256": "16c7c83a2653282cbe4f9efe57759f16ba59826bb2a84c5522de52b9787ed0b1"
+    },
+    {
+      "path": "previews/x-derek-wall90176-2086464559439855938-browser-2086464559439855938-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-derek-wall90176-2086464559439855938-browser-2086464559439855938-video-1.gif",
+      "size": 2665656,
+      "sha256": "f47a17cafe80b112f303d6d834d35ea8166e4b7187b4f958cab492649968c4ed"
+    },
+    {
+      "path": "previews/x-dheepanratnam-2086312209919963371-browser-2086312209919963371-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-dheepanratnam-2086312209919963371-browser-2086312209919963371-video-1.gif",
+      "size": 5047814,
+      "sha256": "86c0d4e1c439730874063609aa580cf4961a33c98e52ddbe7ee9e032437ce229"
+    },
+    {
+      "path": "previews/x-dheepanratnam-2086493087707086919-browser-2086493087707086919-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-dheepanratnam-2086493087707086919-browser-2086493087707086919-video-1.gif",
+      "size": 2018011,
+      "sha256": "d3c2a57f09028cf55db1936db5a7c9d6840d3c37fb42acf84efb0c8a9d005ce3"
+    },
+    {
+      "path": "previews/x-futurevibesai-2086443552649941148-browser-2086443552649941148-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-futurevibesai-2086443552649941148-browser-2086443552649941148-video-1.gif",
+      "size": 3173804,
+      "sha256": "053cbf4f9ac9e61eddcde535e13a5b33010c153b600a3e6289549a51136c40b6"
+    },
+    {
+      "path": "previews/x-futurevibesai-2086777152666796255-browser-2086777152666796255-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-futurevibesai-2086777152666796255-browser-2086777152666796255-video-1.gif",
+      "size": 6001910,
+      "sha256": "13561c6c6444a2971772be7c9ed22a601378bb7cffeef65371eac24b7d285e26"
+    },
+    {
+      "path": "previews/x-gizakdag-2086774589426643034-browser-2086774589426643034-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-gizakdag-2086774589426643034-browser-2086774589426643034-video-1.gif",
+      "size": 6168207,
+      "sha256": "97541b347db1bbed4b4ea061220710403f768e7985751fe6cb6eff1a35029cdc"
+    },
+    {
+      "path": "previews/x-godofprompt-2086142925063516348-browser-2086142925063516348-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-godofprompt-2086142925063516348-browser-2086142925063516348-video-1.gif",
+      "size": 5759334,
+      "sha256": "665ec9f715d0f9da49eed3b3ea9790aae5e2114b80e96540d99b4e1a43cbf8b9"
+    },
+    {
+      "path": "previews/x-i-amshiti-2086828210457604364-browser-2086828210457604364-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-i-amshiti-2086828210457604364-browser-2086828210457604364-video-1.gif",
+      "size": 5852266,
+      "sha256": "9fcaf3b63d80ce3ce2b09fbffb6f20de3428429302ccd329b14c46679e26c0d6"
+    },
+    {
+      "path": "previews/x-iamahmedfaraz66-2086298926617903365-browser-2086298926617903365-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-iamahmedfaraz66-2086298926617903365-browser-2086298926617903365-video-1.gif",
+      "size": 4870627,
+      "sha256": "f1763c3ee3c1a99ae2ad1fa68e8ae8eba680a05caa95a8c764da874a433fd92f"
+    },
+    {
+      "path": "previews/x-imastudio-ai-2086429537127297091-browser-2086429537127297091-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-imastudio-ai-2086429537127297091-browser-2086429537127297091-video-1.gif",
+      "size": 2738152,
+      "sha256": "ddf537f0cfd1df6f33268afd5acb1cccfd697b45f3785b645db102037a518fa3"
+    },
+    {
+      "path": "previews/x-john87445528-2086787356556685419-browser-2086787356556685419-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-john87445528-2086787356556685419-browser-2086787356556685419-video-1.gif",
+      "size": 24345509,
+      "sha256": "b0c19be7be2bb06c239fcccafa92b80b9c582d5eefee4d7cdc63cb9135efec0e"
+    },
+    {
+      "path": "previews/x-mayz1169-2086427292755247409-browser-2086427292755247409-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-mayz1169-2086427292755247409-browser-2086427292755247409-video-1.gif",
+      "size": 2098466,
+      "sha256": "dfefcae77d4d49b1d55628e764e145ee78efebaf5906f25bff2c5a7467dbbc7b"
+    },
+    {
+      "path": "previews/x-mayz1169-2086430481072218307-browser-2086430481072218307-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-mayz1169-2086430481072218307-browser-2086430481072218307-video-1.gif",
+      "size": 2188564,
+      "sha256": "406fe588764ecf2d0f6c76a152b054c5f7eb6430ef3d21a11e2c06cc35386dfe"
+    },
+    {
+      "path": "previews/x-mimu-ai1-2086474098859987150-browser-2086474098859987150-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-mimu-ai1-2086474098859987150-browser-2086474098859987150-video-1.gif",
+      "size": 6177876,
+      "sha256": "e3443f45d4cfd69d590b27b40e5300aaaed2f15501a402265600a1e2a82c7748"
+    },
+    {
+      "path": "previews/x-nicolasmariar-2086226500538273920-browser-2086226500538273920-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-nicolasmariar-2086226500538273920-browser-2086226500538273920-video-1.gif",
+      "size": 2946722,
+      "sha256": "d125fa0ee0f4ea8d209004e871e02febe61962f65a6b942a78b8bfd04f848bd6"
+    },
+    {
+      "path": "previews/x-nicolasmariar-2086951328098513269-browser-2086951328098513269-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-nicolasmariar-2086951328098513269-browser-2086951328098513269-video-1.gif",
+      "size": 9018602,
+      "sha256": "c84856f22c8a745afedafe7996fa141afd313a16a91508483961e74dee5b6600"
+    },
+    {
+      "path": "previews/x-nvtdanh-2086774974921200055-browser-2086774974921200055-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-nvtdanh-2086774974921200055-browser-2086774974921200055-video-1.gif",
+      "size": 5666014,
+      "sha256": "3085b287850df689f76a651bfef8150dc03442522b03af93f6aa4039f65df571"
+    },
+    {
+      "path": "previews/x-oggii-0-2083436822085165289-browser-2083436822085165289-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-oggii-0-2083436822085165289-browser-2083436822085165289-video-1.gif",
+      "size": 2172809,
+      "sha256": "babf88912808c26eb78f3ab792fb6b521d622f3b94463b158b271cf1e52c0396"
+    },
+    {
+      "path": "previews/x-saniaspeaks-2085932310923251950-browser-2085932310923251950-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-saniaspeaks-2085932310923251950-browser-2085932310923251950-video-1.gif",
+      "size": 4050417,
+      "sha256": "5370e19925cb93e24a835b65643f5286a1a55ce782abb866a6b7e75105b396e7"
+    },
+    {
+      "path": "previews/x-sebatheepan-2084311486277599712-browser-2084311486277599712-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-sebatheepan-2084311486277599712-browser-2084311486277599712-video-1.gif",
+      "size": 2332009,
+      "sha256": "0387f84cde755ca9264a1f008a17988036f9e0b025faf24fd4d2f822ffb67a44"
+    },
+    {
+      "path": "previews/x-soranlan-2086461295818084617-browser-2086461295818084617-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-soranlan-2086461295818084617-browser-2086461295818084617-video-1.gif",
+      "size": 2169608,
+      "sha256": "b16dea267483b6d387b964b6d338803bf7750acd27b5af3291bcd8b08d39955f"
+    },
+    {
+      "path": "previews/x-strength04-x-2086471165581902327-browser-2086471165581902327-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-strength04-x-2086471165581902327-browser-2086471165581902327-video-1.gif",
+      "size": 5177555,
+      "sha256": "98e89cc3925b8c6c16592cd6da8ee44603917e53dea67a5ce9839b0ff392f01c"
+    },
+    {
+      "path": "previews/x-techhalla-2081333381401334006-browser-2081333381401334006-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-techhalla-2081333381401334006-browser-2081333381401334006-video-1.gif",
+      "size": 4278131,
+      "sha256": "62182358876c39a7437c2d693fce819be12ddbcb40101b17553536aa7c4b1952"
+    },
+    {
+      "path": "previews/x-techiebysa-2084600512180113820-browser-2084600512180113820-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-techiebysa-2084600512180113820-browser-2084600512180113820-video-1.gif",
+      "size": 2488005,
+      "sha256": "64754036326783dddf481ff990e43fb4144272f2a91fe0e18d49933eed2576ff"
+    },
+    {
+      "path": "previews/x-techiebysa-2086089483682734427-browser-2086089483682734427-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-techiebysa-2086089483682734427-browser-2086089483682734427-video-1.gif",
+      "size": 3296552,
+      "sha256": "41a7d3aa4d4418bd4698f5bd1470799b4537f5821a6b6e72869726b1883c313c"
+    },
+    {
+      "path": "previews/x-techiebysa-2086773163870871656-browser-2086773163870871656-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-techiebysa-2086773163870871656-browser-2086773163870871656-video-1.gif",
+      "size": 6945784,
+      "sha256": "fc2e31d0d6af81a01025dbe820982cc58d71b7209cf85fab9634a5ff5a2954eb"
+    },
+    {
+      "path": "previews/x-techiebysa-2086815556930281726-browser-2086815556930281726-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-techiebysa-2086815556930281726-browser-2086815556930281726-video-1.gif",
+      "size": 5370311,
+      "sha256": "f71a32b82f1724a1977e25ba0eba8adaad3c2cb998066a3b7efb7f8ec0015018"
+    },
+    {
+      "path": "previews/x-zephyraleigh-2086466812347297938-browser-2086466812347297938-video-1.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/previews/x-zephyraleigh-2086466812347297938-browser-2086466812347297938-video-1.gif",
+      "size": 6386967,
+      "sha256": "6b750444358b6bb4cd4c4d56113a5af21afe977f5531dd8bfe81cc9861ccdc36"
+    },
+    {
+      "path": "skills/3d-animation-short-generator.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/skills/3d-animation-short-generator.gif",
+      "size": 2289031,
+      "sha256": "1bf1ad020c4d8548a23902133c4704b2c2503efef1de40889cf0eb3a92467285"
+    },
+    {
+      "path": "skills/brand-promo-video-generator.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/skills/brand-promo-video-generator.gif",
+      "size": 1031726,
+      "sha256": "1346688e90749b42ca15f94fc80078ebb7d98a9bf23f409f6a2f11d6f55c5ba5"
+    },
+    {
+      "path": "skills/co-op-game-intro-generator.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/skills/co-op-game-intro-generator.gif",
+      "size": 2084411,
+      "sha256": "b6c12f7ac0e476645b8228e4b6b6cb9650c3b92d7e773b3d68c1dadac733cdde"
+    },
+    {
+      "path": "skills/direct-street-interview-video.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/skills/direct-street-interview-video.gif",
+      "size": 5168650,
+      "sha256": "7a970fddd4184bed3efb18a0b36ab42a2cb4c09d38051cf073521f67e5850cf4"
+    },
+    {
+      "path": "skills/h3-prompt-writing.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/skills/h3-prompt-writing.gif",
+      "size": 3935099,
+      "sha256": "c9cc6c6177441542141ae28221cd8f5029774ab33acb3c70c8e57f78346405a9"
+    },
+    {
+      "path": "skills/handdrawn-live-video-generator.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/skills/handdrawn-live-video-generator.gif",
+      "size": 1952523,
+      "sha256": "4bbc23442baedd2463e3c111221946fce59bd55d498e2c522d3da9b295083e55"
+    },
+    {
+      "path": "skills/minimalist-product-ad-generator.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/skills/minimalist-product-ad-generator.gif",
+      "size": 1106280,
+      "sha256": "f25d9b4f9c2a8d881d8bbefdb3076a4d79fd46246d11b75d1a5ee278b5cc38f7"
+    },
+    {
+      "path": "skills/music-video-subtitle-generator.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/skills/music-video-subtitle-generator.gif",
+      "size": 2097917,
+      "sha256": "e266707a77965622d175d012370a638cb2bef660532950634c28434fd87697e2"
+    },
+    {
+      "path": "skills/paper-collage-explainer-generator.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/skills/paper-collage-explainer-generator.gif",
+      "size": 1551277,
+      "sha256": "f89d8c00943dbe02fae0b709ebb5705fc80a75bfd13bbb0cefdb01eb31b4a8f3"
+    },
+    {
+      "path": "skills/papercraft-stop-motion-explainer.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/skills/papercraft-stop-motion-explainer.gif",
+      "size": 2322085,
+      "sha256": "6bc26e1724e6dbe250fe10b22924fa914602d98f1634b3410bf208dfc05ec59f"
+    },
+    {
+      "path": "skills/stage-startle-to-truce-encounter.gif",
+      "url": "https://github.com/aquafeeel/LingDoAI-Releases/releases/download/creative-dna-v1.1.1/skills/stage-startle-to-truce-encounter.gif",
+      "size": 4143578,
+      "sha256": "7e9f89ec423798b249e7c4541210694dad3f6e11f51919c57cd49ff5a95825bf"
+    }
+  ]
+}
